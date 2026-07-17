@@ -1,3 +1,5 @@
+import { douyinAvatar, douyinProfile } from "./media";
+
 const guideCards = [
   {
     id: "arrival",
@@ -88,11 +90,10 @@ export default function Home() {
       </nav>
 
       <section className="hero" id="top">
-        <img src="/campus-hero.png" alt="现代校园步道与教学楼氛围图" />
         <div className="heroOverlay" />
         <div className="heroContent">
           <div className="heroCreator" aria-label="抖音主页身份信息">
-            <img src="/douyin-avatar.jpg" alt="有饭吃（工科大）抖音头像" />
+            <img src={douyinAvatar} alt="有饭吃（工科大）抖音头像" />
             <span>
               <strong>有饭吃（工科大）</strong>
               <small>抖音号 1556734279 · 同城学长视角</small>
@@ -169,7 +170,7 @@ export default function Home() {
           </div>
         </div>
         <div className="creatorCard">
-          <img src="/douyin-profile.jpg" alt="抖音主页截图：有饭吃（工科大）" />
+          <img src={douyinProfile} alt="抖音主页截图：有饭吃（工科大）" />
           <div className="creatorTags">
             <span>抖音号 1556734279</span>
             <span>山西·晋中</span>
