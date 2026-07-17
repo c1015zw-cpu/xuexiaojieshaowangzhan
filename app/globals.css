@@ -445,7 +445,7 @@ h1 {
 
 .creatorCard img {
   width: 100%;
-  max-height: 520px;
+  max-height: 460px;
   object-fit: cover;
   object-position: top;
   border-radius: 8px;
@@ -612,7 +612,8 @@ h1 {
   }
 
   .hero {
-    min-height: 720px;
+    min-height: auto;
+    align-items: start;
   }
 
   .heroOverlay {
@@ -621,20 +622,23 @@ h1 {
 
   .heroContent {
     width: 100%;
-    padding: 0 18px 48px;
+    padding: 34px 18px 42px;
   }
 
   h1 {
-    font-size: clamp(42px, 13vw, 58px);
+    font-size: clamp(34px, 11vw, 48px);
+    line-height: 1.06;
   }
 
   .heroContent p:not(.eyebrow) {
-    font-size: 17px;
+    font-size: 16px;
+    line-height: 1.55;
   }
 
   .heroCreator {
     width: 100%;
     border-radius: 8px;
+    margin-bottom: 18px;
   }
 
   .heroCreator img {
@@ -656,6 +660,7 @@ h1 {
 
   .sectionHead {
     padding-top: 56px;
+    padding-bottom: 22px;
   }
 
   .cardGrid {
@@ -703,6 +708,10 @@ h1 {
 
   .creatorCard {
     padding: 12px;
+  }
+
+  .creatorCard img {
+    max-height: 380px;
   }
 
   .detailHero {
